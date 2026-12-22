@@ -1,5 +1,7 @@
 # CareWork — Clinician dashboard for between-session care
 
+**Live demo:** [care-work.vercel.app](https://care-work.vercel.app/)
+
 CareWork is a React dashboard that helps clinicians manage chronic care between
 visits through the concept of **homework**: a bundle of patient tasks
 (medication titration, labs, exercise, lifestyle, self-report, education) that
