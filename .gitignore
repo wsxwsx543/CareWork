@@ -1,0 +1,29 @@
+# Local study archive (not for version control)
+local-archive/
+
+node_modules
+dist
+dist-ssr
+.env
+.env.local
+.env.*.local
+*.log
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Vercel CLI artifacts
+.vercel
+.turbo
+
+# TypeScript build cache
+tsconfig.tsbuildinfo
+
+# Editor
+.cursor/
