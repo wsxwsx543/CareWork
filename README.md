@@ -103,9 +103,3 @@ The proxy posts to `${DEEPSEEK_BASE_URL}/chat/completions` with
 `deepseek-chat`). DeepSeek's API is OpenAI-compatible, so swapping models or
 providers is a one-line change in the environment.
 
-## Out of scope (intentionally)
-
-Authentication, persistence, real FHIR/EHR integration, audit logging, and a
-durable patient store. These should slot in cleanly: the proxy is the natural
-place to add auth, and the Zustand store can be swapped for a backed
-datasource without touching the components.
